@@ -3,7 +3,7 @@ Welcome! This repository is the community hub for **[videocreator.dev](https://v
 
 This space is open for everyone to report bugs, request features, provide feedback, ask questions, share answers, and discuss anything related to Video Creator.
 
-👉 **[Start here in GitHub Discussions](https://github.com/kumaryoge/videocreator-support/discussions)**
+👉 **[Start here in GitHub Discussions](https://github.com/kumaryoge/videocreator-community/discussions)**
 
 ---
 
