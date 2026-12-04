@@ -1,2 +1,11 @@
-# videocreator-support
-Bug reports, feature requests, general feedback, questions and discussions for [videocreator.dev](https://videocreator.dev/)
+# videocreator.dev Community
+Welcome! This repository is the community hub for **[videocreator.dev](https://videocreator.dev)**.
+
+This space is open for everyone to report bugs, request features, provide feedback, ask questions, share answers, and discuss anything related to Video Creator.
+
+👉 **[Start here in GitHub Discussions](https://github.com/kumaryoge/videocreator-support/discussions)**
+
+---
+
+### Quick Tips Before Posting
+* **Include your YAML:** Wrap your YAML snippet in triple backticks (` ```yaml `) so it formats cleanly.
