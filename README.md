@@ -8,4 +8,4 @@ This space is open for everyone to report bugs, request features, provide feedba
 ---
 
 ### Quick Tips Before Posting
-* **Include your YAML:** Wrap your YAML snippet in triple backticks (` ```yaml `) so it formats cleanly.
+* **Include your YAML for faster help:** Wrap your YAML snippet in triple backticks (` ```yaml `) so it formats cleanly.
